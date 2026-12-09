@@ -48,6 +48,10 @@ One thing at a time, with the three parts of the program at the bottom, within r
 
 ![Bizly on a phone](docs/screenshots/phones.png)
 
+## Built with AI
+
+Bizly was built with AI coding assistants (Claude Code, and Lovable for the finance part). What we asked them, step by step, and the prompts the app sends to Gemini: [PROMPTS.md](PROMPTS.md).
+
 ## Getting started
 
 You need Windows, Python 3.11 or newer and SQL Server (Express is enough) with Windows Authentication.
