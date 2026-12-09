@@ -1,3 +1,3 @@
 @echo off
-rem A csontvaz: ures adatbazis, uj kliensnek. Uj kliens: clienti\schelet masolata, majd inditas.bat <mappa neve>
+rem The empty version, for a new client. Another client: copy clienti\schelet, then run inditas.bat <folder name>
 call "%~dp0inditas.bat" schelet

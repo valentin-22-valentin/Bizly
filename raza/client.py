@@ -42,11 +42,11 @@ class Client:
 def load(id_: str = "demo") -> Client:
     folder = ROOT / "clienti" / id_
     if not re.fullmatch(r"\w+", id_) or not (folder / "client.json").exists():
-        raise SystemExit(f"  Nincs ilyen kliens: clienti\\{id_}\\client.json")
+        raise SystemExit(f"  No such client: clienti\\{id_}\\client.json")
     raw = json.loads((folder / "client.json").read_text(encoding="utf-8-sig"))
     database = raw.get("database")
     if database is not None and not re.fullmatch(r"\w{1,60}", database):
-        raise SystemExit("  client.json: a database csak betű, szám és _ lehet")
+        raise SystemExit("  client.json: database may only contain letters, digits and _")
     color = raw.get("color", "")
     return Client(
         id=id_, name=str(raw.get("name") or "Bizly")[:40], folder=folder, port=int(raw.get("port", 8420)), database=database,

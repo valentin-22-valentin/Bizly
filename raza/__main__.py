@@ -29,16 +29,16 @@ url = f"http://localhost:{port}"
 # happen to a copy of the program that is already running.
 with socket.socket() as probe:
     if probe.connect_ex(("127.0.0.1", port)) == 0:
-        print(f"  A {port}-es porton már fut valami, valószínűleg maga a program: {url}")
+        print(f"  Something is already running on port {port}, most likely the program itself: {url}")
         if not args.no_browser:
             webbrowser.open(url)
         raise SystemExit(1)
 try:
     app = make_app(whose)
 except DatabaseDown as exc:
-    print(f"\n  Nem érem el az adatbázist. Fut az SQL Server, és megvan benne az adatbázis?\n  {exc}\n")
+    print(f"\n  Cannot reach the database. Is SQL Server running, and does it have the database?\n  {exc}\n")
     raise SystemExit(1)
 if not args.no_browser:
     threading.Timer(1.2, webbrowser.open, [url]).start()
-print(f"\n  A program fut: {url}\n  Leállítás: Ctrl+C, vagy zárd be ezt az ablakot.\n")
+print(f"\n  Bizly is running: {url}\n  To stop it: Ctrl+C, or close this window.\n")
 web.run_app(app, host="127.0.0.1", port=port, print=None, loop=asyncio.new_event_loop())

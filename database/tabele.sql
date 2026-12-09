@@ -1,7 +1,7 @@
-﻿-- Toate tabelele aplicatiei. Se poate rula de oricate ori: creeaza doar ce lipseste.
--- Programul il ruleaza la fiecare pornire (raza/db.py).
+﻿-- All the tables of the app. Can be run any number of times: it only creates what is missing.
+-- The program runs it at every start (raza/db.py).
 
--- ============ Utilizatori si cautarea de firme ============
+-- ============ Users and the company search ============
 
 IF OBJECT_ID('dbo.users') IS NULL CREATE TABLE dbo.users (
   id INT IDENTITY PRIMARY KEY,
@@ -79,15 +79,15 @@ CREATE OR ALTER VIEW dbo.user_activity AS
 SELECT a.id, u.username, a.action, a.detail, a.at FROM dbo.activity a JOIN dbo.users u ON u.id = a.user_id
 GO
 
--- ============ Contabilitate: aceleasi foi si coloane ca in Excel ============
+-- ============ Accounting: the same sheets and columns as in the Excel file ============
 
 IF OBJECT_ID('dbo.companii') IS NULL CREATE TABLE dbo.companii (
   id INT IDENTITY PRIMARY KEY,
-  user_id INT NULL REFERENCES dbo.users(id) ON DELETE CASCADE,   -- al cui este; NULL = firma demo, o vede oricine
+  user_id INT NULL REFERENCES dbo.users(id) ON DELETE CASCADE,   -- whose it is; NULL = the demo company, everybody sees it
   denumire NVARCHAR(200) NOT NULL,
   moneda CHAR(3) NOT NULL DEFAULT 'RON', cota_tva DECIMAL(5,2) NULL,
   perioada_start DATE NULL, perioada_sfarsit DATE NULL,
-  detalii NVARCHAR(MAX) NULL,                                    -- foaia Citeste-ma (JSON)
+  detalii NVARCHAR(MAX) NULL,                                    -- the Citeste-ma sheet (JSON)
   creat DATETIME2(0) NOT NULL DEFAULT SYSDATETIME()
 );
 GO
@@ -95,14 +95,14 @@ GO
 IF OBJECT_ID('dbo.plan_conturi') IS NULL CREATE TABLE dbo.plan_conturi (
   cont VARCHAR(10) PRIMARY KEY,                                  -- text: 371, 4111, 5121
   denumire NVARCHAR(200) NOT NULL,
-  clasa AS LEFT(cont, 1)                                         -- 6 = cheltuieli, 7 = venituri
+  clasa AS LEFT(cont, 1)                                         -- 6 = costs, 7 = revenue
 );
 GO
 
 IF OBJECT_ID('dbo.jurnal_contabil') IS NULL CREATE TABLE dbo.jurnal_contabil (
   id INT IDENTITY PRIMARY KEY,
   companie_id INT NOT NULL REFERENCES dbo.companii(id) ON DELETE CASCADE,
-  nr_nota INT NOT NULL,                                          -- o nota = o linie Debit + o linie Credit
+  nr_nota INT NOT NULL,                                          -- one entry = one Debit line + one Credit line
   data DATE NOT NULL,
   luna AS CONVERT(CHAR(7), data, 126),                           -- 2025-01
   tip_document NVARCHAR(50) NOT NULL, explicatie NVARCHAR(250) NOT NULL, partener NVARCHAR(150) NULL,
@@ -148,25 +148,25 @@ GO
 IF OBJECT_ID('dbo.bilant_simplificat') IS NULL CREATE TABLE dbo.bilant_simplificat (
   companie_id INT NOT NULL REFERENCES dbo.companii(id) ON DELETE CASCADE,
   an SMALLINT NOT NULL,
-  ordine SMALLINT NOT NULL,                                      -- ordinea randurilor din Excel
+  ordine SMALLINT NOT NULL,                                      -- row order in the Excel file
   pozitie NVARCHAR(150) NOT NULL, valoare DECIMAL(18,2) NOT NULL,
   PRIMARY KEY (companie_id, an, ordine)
 );
 GO
 
--- Fisierele incarcate din aplicatie (pagina Firma mea)
+-- Files uploaded in the app (the My business page)
 IF COL_LENGTH('dbo.companii', 'sursa') IS NULL ALTER TABLE dbo.companii ADD
-  sursa NVARCHAR(200) NULL, importat DATETIME2(0) NULL,          -- numele fisierului, cand a fost incarcat
-  rezultat_import NVARCHAR(MAX) NULL;                            -- ce foi au fost gasite (JSON)
+  sursa NVARCHAR(200) NULL, importat DATETIME2(0) NULL,          -- file name, when it was uploaded
+  rezultat_import NVARCHAR(MAX) NULL;                            -- which sheets were found (JSON)
 GO
 IF COL_LENGTH('dbo.cont_profit_pierdere', 'alte_cheltuieli') IS NULL ALTER TABLE dbo.cont_profit_pierdere ADD
-  alte_cheltuieli NVARCHAR(MAX) NULL;                            -- cheltuieli fara coloana proprie (JSON)
+  alte_cheltuieli NVARCHAR(MAX) NULL;                            -- costs without a column of their own (JSON)
 GO
 IF COL_LENGTH('dbo.cash_flow', 'alte_plati') IS NULL ALTER TABLE dbo.cash_flow ADD
-  alte_plati NVARCHAR(MAX) NULL;                                 -- plati fara coloana proprie (JSON)
+  alte_plati NVARCHAR(MAX) NULL;                                 -- payments without a column of their own (JSON)
 GO
 
--- Conversatia cu asistentul
+-- The conversation with the assistant
 IF OBJECT_ID('dbo.chat_messages') IS NULL CREATE TABLE dbo.chat_messages (
   id INT IDENTITY PRIMARY KEY,
   user_id INT NOT NULL REFERENCES dbo.users(id) ON DELETE CASCADE,
@@ -176,7 +176,7 @@ IF OBJECT_ID('dbo.chat_messages') IS NULL CREATE TABLE dbo.chat_messages (
 );
 GO
 
--- Vederi pentru grafice si rapoarte
+-- Views for charts and reports
 
 CREATE OR ALTER VIEW dbo.v_jurnal AS
 SELECT j.id, j.companie_id, j.nr_nota, j.data, j.luna, j.tip_document, j.explicatie, j.partener,
@@ -189,7 +189,7 @@ SELECT b.companie_id, b.an, b.cont, p.denumire, p.clasa, b.rulaj_debitor, b.rula
 FROM dbo.balanta_conturi b JOIN dbo.plan_conturi p ON p.cont = b.cont;
 GO
 
--- O linie pe luna: venituri, cheltuieli, rezultat, numerar
+-- One line per month: revenue, costs, result, cash
 CREATE OR ALTER VIEW dbo.v_indicatori_lunari AS
 SELECT r.companie_id, r.luna, r.venituri_707 AS venituri, r.cost_marfuri_607 AS cost_marfuri, r.marja_bruta,
        CAST(100 * r.marja_bruta / NULLIF(r.venituri_707, 0) AS DECIMAL(9,2)) AS marja_bruta_procent,
