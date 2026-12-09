@@ -1,0 +1,287 @@
+{
+ "what": "Pâine cu maia, livrată la ușă în fiecare dimineață",
+ "params": {
+  "what": "Pâine cu maia, livrată la ușă în fiecare dimineață",
+  "buyers": "",
+  "areas": [
+   {
+    "name": "Județul Cluj",
+    "country": "RO",
+    "region": "R91733"
+   }
+  ],
+  "price": "high",
+  "lang": "ro",
+  "industry": "Food and farming"
+ },
+ "avatars": [
+  {
+   "name": "Elena",
+   "age": 34,
+   "sex": "F",
+   "age_from": 30,
+   "age_to": 42,
+   "job": "Manager într-o corporație",
+   "about": "Are doi copii mici și este foarte atentă la mâncarea din casă. Cumpără pâine cu maia pentru că este mai sănătoasă și vrea să o primească direct la ușă.",
+   "wants": [
+    "Pâine proaspătă și sănătoasă pentru copii",
+    "Livrare sigură la ușă înainte de micul dejun",
+    "Ingrediente curate fără aditivi sau amelioratori"
+   ],
+   "doubts": [
+    "Prețul este destul de ridicat pentru fiecare zi",
+    "Dacă nu ajunge curierul la timp dimineața",
+    "Dacă pâinea se păstrează moale mai multe zile"
+   ],
+   "channels": [
+    {
+     "where": "Grupuri de mame pe Facebook",
+     "when": "Seara după ora opt"
+    },
+    {
+     "where": "Reclame pe Instagram",
+     "when": "Dimineața în timpul cafelei"
+    },
+    {
+     "where": "Postări pe bloguri de parenting",
+     "when": "În pauza de prânz"
+    }
+   ],
+   "ad": {
+    "headline": "Pâine caldă cu maia la ușa ta",
+    "text": "Începe dimineața cu o pâine gustoasă și sănătoasă pentru toată familia. Livrăm proaspăt în fiecare zi direct la tine acasă."
+   },
+   "places": [
+    {
+     "label": "Grădinițe private",
+     "search": "grădiniță privată"
+    },
+    {
+     "label": "Clinici pediatrice",
+     "search": "pediatrie"
+    },
+    {
+     "label": "Săli de pilates",
+     "search": "sala pilates"
+    },
+    {
+     "label": "Magazine bio",
+     "search": "magazin bio"
+    }
+   ],
+   "looks": {
+    "hair": "long",
+    "hair_color": "brown",
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "name": "Radu",
+   "age": 45,
+   "sex": "M",
+   "age_from": 40,
+   "age_to": 52,
+   "job": "Programator senior",
+   "about": "Lucrează mult de acasă și apreciază produsele artizanale de calitate. Este dispus să plătească mai mult pentru un gust autentic și pentru confortul livrării.",
+   "wants": [
+    "Gust autentic de pâine făcută ca pe vremuri",
+    "Cojă crocantă și miez aerat cu maia",
+    "Economie de timp prin livrare automată acasă"
+   ],
+   "doubts": [
+    "Abonamentul lunar ar putea fi prea scump",
+    "Procesul de comandă online poate fi complicat",
+    "Dimensiunea pâinii ar putea fi prea mică"
+   ],
+   "channels": [
+    {
+     "where": "Rețeaua LinkedIn",
+     "when": "În timpul pauzelor de lucru"
+    },
+    {
+     "where": "Reclame pe Facebook",
+     "when": "Seara târziu"
+    },
+    {
+     "where": "Newslettere despre tehnologie",
+     "when": "Dimineața devreme"
+    }
+   ],
+   "ad": {
+    "headline": "Pâine artizanală livrată în fiecare dimineață",
+    "text": "Bucură-te de gustul autentic al pâinii cu maia fără să ieși din casă. Îți aducem pâinea proaspătă chiar la ușă."
+   },
+   "places": [
+    {
+     "label": "Cafenele de specialitate",
+     "search": "cafenea specialitate"
+    },
+    {
+     "label": "Săli de fitness",
+     "search": "sala fitness"
+    },
+    {
+     "label": "Spălătorii auto",
+     "search": "spălătorie auto"
+    },
+    {
+     "label": "Terenuri de tenis",
+     "search": "teren tenis"
+    }
+   ],
+   "looks": {
+    "hair": "short",
+    "hair_color": "dark",
+    "glasses": true,
+    "beard": true
+   }
+  },
+  {
+   "name": "Maria",
+   "age": 62,
+   "sex": "F",
+   "age_from": 58,
+   "age_to": 70,
+   "job": "Pensionară",
+   "about": "Are probleme digestive din cauza pâinii din comerț și caută variante ușor de digerat. Copiii ei locuiesc departe și îi fac cinste cu acest serviciu.",
+   "wants": [
+    "Pâine ușor de digerat fără balonare",
+    "Liniștea că are pâine zilnic fără drumuri",
+    "Servicii amabile și livrare punctuală la ușă"
+   ],
+   "doubts": [
+    "Prețul este prea mare pentru o pensie",
+    "Nu se pricepe să comande pe internet",
+    "Pâinea cu maia ar putea fi acrișoară"
+   ],
+   "channels": [
+    {
+     "where": "Grupuri locale de vecini",
+     "when": "După-amiaza"
+    },
+    {
+     "where": "Recomandări pe WhatsApp",
+     "when": "La prânz"
+    },
+    {
+     "where": "Ziare locale online",
+     "when": "Dimineața"
+    }
+   ],
+   "ad": {
+    "headline": "Pâine sănătoasă ușor de digerat",
+    "text": "Uită de grija cumpărăturilor zilnice. Îți livrăm pâine curată cu maia direct la ușa ta în fiecare dimineață."
+   },
+   "places": [
+    {
+     "label": "Cabinet stomatologic",
+     "search": "stomatologie"
+    },
+    {
+     "label": "Laboratoare de analize",
+     "search": "analize medicale"
+    },
+    {
+     "label": "Saloane de coafură",
+     "search": "coafura"
+    },
+    {
+     "label": "Farmacii naturiste",
+     "search": "plafar"
+    }
+   ],
+   "looks": {
+    "hair": "short",
+    "hair_color": "grey",
+    "glasses": true,
+    "beard": false
+   }
+  }
+ ],
+ "advice": {
+  "verdict": "Șansele depind de cum convingi oamenii că prețul mai mare merită pentru livrarea la ușă și calitatea maielei. Ai clienți care vor confort și sănătate, dar se tem de costuri și întârzieri.",
+  "pitch": "Primești pâine proaspătă cu maia la ușă în fiecare dimineață.",
+  "tips": [
+   {
+    "title": "Promite o oră clară de livrare",
+    "why": "Elimini teama că pâinea nu ajunge la timp înainte de micul dejun.",
+    "steps": [
+     "Notează azi la ce oră ajungi de obicei la fiecare adresă",
+     "Spune fiecărui client între ce ore primește pâinea",
+     "Anunță-l printr-un mesaj în ziua în care întârzii"
+    ],
+    "text": "",
+    "cost": "free",
+    "time": "day",
+    "who": 1
+   },
+   {
+    "title": "Arată pe scurt ce ingrediente folosești",
+    "why": "Lămurești mamele și persoanele cu probleme digestive ce conține pâinea.",
+    "steps": [
+     "Scrie lista scurtă de ingrediente",
+     "Arată că nu folosești amelioratori",
+     "Publică textul pe grupurile locale"
+    ],
+    "text": "",
+    "cost": "free",
+    "time": "day",
+    "who": 3
+   },
+   {
+    "title": "Roagă clienții mulțumiți să te recomande",
+    "why": "Vecinii au încredere în cineva care primește deja pâinea dimineața.",
+    "steps": [
+     "Întreabă azi trei clienți dacă sunt mulțumiți",
+     "Oferă-le o pâine în plus pentru fiecare vecin care comandă",
+     "Pune în pungă un bilet cu oferta"
+    ],
+    "text": "Spune unui vecin despre livrarea noastră de dimineață și primești o pâine cadou.",
+    "cost": "small",
+    "time": "week",
+    "who": 0
+   },
+   {
+    "title": "Mergi la clinicile pediatrice din Cluj",
+    "why": "Găsești direct părinți atenți la ce mănâncă cei mici.",
+    "steps": [
+     "Pregătește pliante simple despre pâine",
+     "Mergi la clinici pediatrice",
+     "Lasă un bilet cu datele de contact"
+    ],
+    "text": "Pâine proaspătă cu maia livrată la ușă în fiecare dimineață pentru familia ta.",
+    "cost": "small",
+    "time": "week",
+    "who": 1
+   },
+   {
+    "title": "Explică cum se păstrează pâinea",
+    "why": "Răspunzi la îndoiala că pâinea nu rămâne moale mai multe zile.",
+    "steps": [
+     "Scrie un sfat simplu de păstrare",
+     "Trimite sfatul după prima comandă",
+     "Pune textul pe site"
+    ],
+    "text": "",
+    "cost": "free",
+    "time": "hour",
+    "who": 2
+   }
+  ],
+  "helps": [
+   "Livrare direct la ușă dimineața",
+   "Pâine cu maia curată",
+   "Clienți care vor confort"
+  ],
+  "hurts": [
+   "Preț ridicat",
+   "Teama de întârziere la livrare",
+   "Îndoieli despre prospețime"
+  ],
+  "avoid": [
+   "Nu da reduceri mari care să scadă valoarea percepută a pâinii artizanale.",
+   "Nu promite ore de livrare pe care curierul nu le poate respecta în Cluj."
+  ]
+ }
+}

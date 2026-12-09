@@ -1,0 +1,287 @@
+{
+ "what": "Sourdough bread, delivered to the door every morning",
+ "params": {
+  "what": "Sourdough bread, delivered to the door every morning",
+  "buyers": "",
+  "areas": [
+   {
+    "name": "Județul Cluj",
+    "country": "RO",
+    "region": "R91733"
+   }
+  ],
+  "price": "high",
+  "lang": "en",
+  "industry": "Food and farming"
+ },
+ "avatars": [
+  {
+   "name": "Elena",
+   "age": 34,
+   "sex": "F",
+   "age_from": 30,
+   "age_to": 40,
+   "job": "IT Project Manager",
+   "about": "She works from home in Cluj-Napoca, values healthy organic food for her young family, and appreciates the convenience of fresh bread delivered early without walking to the bakery.",
+   "wants": [
+    "Fresh healthy bread for family breakfasts every morning",
+    "Natural ingredients that are easy on the stomach",
+    "Reliable home delivery before the workday begins"
+   ],
+   "doubts": [
+    "Price is quite high for a daily loaf",
+    "Delivery might be delayed on busy traffic mornings",
+    "Bread might not stay fresh until the evening"
+   ],
+   "channels": [
+    {
+     "where": "Instagram feed ads",
+     "when": "Early morning while waking up"
+    },
+    {
+     "where": "Local parenting Facebook groups",
+     "when": "During evening relaxation"
+    },
+    {
+     "where": "Email newsletters",
+     "when": "During morning work breaks"
+    }
+   ],
+   "ad": {
+    "headline": "Fresh Sourdough Bread Delivered To Your Door",
+    "text": "Enjoy warm, natural sourdough bread every morning without leaving home. Start your family day with healthy ingredients baked locally in Cluj."
+   },
+   "places": [
+    {
+     "label": "Pediatric Clinics",
+     "search": "clinica pediatrie"
+    },
+    {
+     "label": "Specialty Coffee Shops",
+     "search": "cafenea de specialitate"
+    },
+    {
+     "label": "Yoga Studios",
+     "search": "studio yoga"
+    },
+    {
+     "label": "Kindergartens",
+     "search": "gradinita privata"
+    }
+   ],
+   "looks": {
+    "hair": "long",
+    "hair_color": "brown",
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "name": "Mihai",
+   "age": 52,
+   "sex": "M",
+   "age_from": 45,
+   "age_to": 60,
+   "job": "University Professor",
+   "about": "He values traditional Romanian baking methods and superior taste. He is willing to pay more for quality artisanal food that reminds him of authentic home-baked sourdough.",
+   "wants": [
+    "Authentic sourdough taste with a crisp crust",
+    "High quality traditional flour without artificial additives",
+    "Convenient delivery directly to his courtyard"
+   ],
+   "doubts": [
+    "Subscribing online might be too complicated to manage",
+    "High cost compared to standard supermarket bread",
+    "Worry about bread quality changing over time"
+   ],
+   "channels": [
+    {
+     "where": "Facebook newsfeed",
+     "when": "Late afternoon after work"
+    },
+    {
+     "where": "Local news websites",
+     "when": "During morning coffee"
+    },
+    {
+     "where": "Print flyers in mailboxes",
+     "when": "Weekend mornings"
+    }
+   ],
+   "ad": {
+    "headline": "Real Traditional Sourdough Bread Every Day",
+    "text": "Taste the authentic local baking tradition. We deliver fresh, natural sourdough bread straight to your doorstep in Cluj every morning."
+   },
+   "places": [
+    {
+     "label": "Bookstores",
+     "search": "librarie"
+    },
+    {
+     "label": "Pharmacies",
+     "search": "farmacie"
+    },
+    {
+     "label": "Wine Shops",
+     "search": "magazin vinuri"
+    },
+    {
+     "label": "Dental Clinics",
+     "search": "clinica stomatologica"
+    }
+   ],
+   "looks": {
+    "hair": "short",
+    "hair_color": "grey",
+    "glasses": true,
+    "beard": true
+   }
+  },
+  {
+   "name": "Andrei",
+   "age": 27,
+   "sex": "M",
+   "age_from": 22,
+   "age_to": 32,
+   "job": "Software Developer",
+   "about": "He lives alone, earns a high income, and loves trying premium food products. He wants premium doorstep service so he does not waste time shopping during busy work weeks.",
+   "wants": [
+    "Effortless daily breakfast delivered right to door",
+    "Top quality nutritious sourdough for fitness lifestyle",
+    "Simple digital ordering and automatic recurring delivery"
+   ],
+   "doubts": [
+    "Might not finish a full loaf by himself",
+    "Delivery courier might disturb morning sleep",
+    "Expensive commitment for a single person"
+   ],
+   "channels": [
+    {
+     "where": "Reddit local subreddits",
+     "when": "Late night browsing"
+    },
+    {
+     "where": "Instagram stories",
+     "when": "Lunch break hours"
+    },
+    {
+     "where": "Tech podcast ads",
+     "when": "During evening commute"
+    }
+   ],
+   "ad": {
+    "headline": "Upgrade Your Breakfast With Daily Bread Delivery",
+    "text": "Get premium sourdough bread delivered to your door every morning. Fuel your day with healthy, natural food effortlessly."
+   },
+   "places": [
+    {
+     "label": "Fitness Gyms",
+     "search": "sala fitness"
+    },
+    {
+     "label": "Coworking Spaces",
+     "search": "hub coworking"
+    },
+    {
+     "label": "Bouldering Gyms",
+     "search": "sala escalada"
+    },
+    {
+     "label": "Barbershops",
+     "search": "frizerie"
+    }
+   ],
+   "looks": {
+    "hair": "short",
+    "hair_color": "dark",
+    "glasses": false,
+    "beard": true
+   }
+  }
+ ],
+ "advice": {
+  "verdict": "Your chances are strong because busy professionals want fresh sourdough brought to their door. Success depends entirely on fixing doubts about high prices, loaf sizes, and delivery reliability.",
+  "pitch": "Get authentic sourdough bread delivered fresh to your door in Cluj every morning.",
+  "tips": [
+   {
+    "title": "Offer half loaf subscriptions for single buyers",
+    "why": "Single people like Andrei hesitate to subscribe because they cannot finish a full loaf of sourdough before it gets old.",
+    "steps": [
+     "Add a half loaf option on your online order system today.",
+     "Set a lower subscription price point for the smaller daily portion.",
+     "Promote the half loaf size directly on tech forums and fitness channels."
+    ],
+    "text": "Living alone in Cluj? Get fresh sourdough half loaves delivered to your door every morning. Healthy breakfast without any food waste.",
+    "cost": "free",
+    "time": "day",
+    "who": 3
+   },
+   {
+    "title": "Give quiet delivery options to protect morning sleep",
+    "why": "Customers fear early couriers will ring the bell and wake their family or disrupt their quiet morning routine.",
+    "steps": [
+     "Add a box for delivery notes on your order form today.",
+     "Let buyers choose quiet drop off in a doorstep bag or courtyard spot.",
+     "Send a silent message or email notification right after delivery."
+    ],
+    "text": "Fresh sourdough on your doorstep before your workday starts. Choose silent drop off in your courtyard or at your door without doorbell rings.",
+    "cost": "free",
+    "time": "hour",
+    "who": 1
+   },
+   {
+    "title": "Leave print flyers inside local specialty coffee shops",
+    "why": "Elena and local food lovers visit specialty coffee shops daily and value high quality breakfast items.",
+    "steps": [
+     "Print simple paper flyers listing your authentic morning sourdough delivery.",
+     "Ask specialty coffee shop owners in Cluj to display your flyers.",
+     "Restock the flyers every week during morning delivery rounds."
+    ],
+    "text": "Fresh sourdough delivered to your door every morning in Județul Cluj. Traditional flour, crisp crust, authentic taste. Order online for early breakfast.",
+    "cost": "small",
+    "time": "week",
+    "who": 1
+   },
+   {
+    "title": "Add a simple offline phone ordering option",
+    "why": "Older buyers like Mihai want authentic sourdough but worry that complex online subscription forms take too much effort.",
+    "steps": [
+     "Set up a dedicated phone line for order signups today.",
+     "Print flyers with your phone number for neighborhood mailboxes.",
+     "Take regular recurring orders over the phone directly with callers."
+    ],
+    "text": "Authentic sourdough bread delivered to your courtyard every morning. Call us to start your daily morning delivery today.",
+    "cost": "small",
+    "time": "day",
+    "who": 2
+   },
+   {
+    "title": "Give weekly rewards for continuous sourdough subscriptions",
+    "why": "Buyers worry that paying a premium daily price becomes too expensive over long periods.",
+    "steps": [
+     "Create a simple loyalty discount for keeping subscriptions active for one month.",
+     "Include a note about the monthly savings inside delivered bread bags.",
+     "Apply automatic discounts to active recurring orders each month."
+    ],
+    "text": "",
+    "cost": "small",
+    "time": "week",
+    "who": 0
+   }
+  ],
+  "helps": [
+   "Fresh sourdough delivered directly to the door every single morning",
+   "High income customers in Cluj value time and organic artisanal food",
+   "Automatic morning delivery fits work from home routines perfectly"
+  ],
+  "hurts": [
+   "High price compared to daily bread sold in standard supermarkets",
+   "Fear of delivery delays interrupting morning work or sleep routines",
+   "Single buyers worry about wasting a full loaf of sourdough"
+  ],
+  "avoid": [
+   "Do not buy mass supermarket ads because your target buyers want premium local doorstep delivery instead.",
+   "Do not advertise full daily loaves to single apartment dwellers who fear wasting expensive uneaten bread."
+  ]
+ }
+}

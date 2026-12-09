@@ -1,0 +1,210 @@
+/* The same looks as web/app.css; the colours and the top bar come from web/bar.css. */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+
+@theme inline {
+  --radius-sm: 4px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --radius-2xl: 8px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-soft: var(--brand-soft);
+  --color-panel: var(--panel);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --font-sans: "Archivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+
+/* Wide, heavy headings. */
+@utility font-display {
+  font-family: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  font-stretch: 112%;
+  font-weight: 760;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+:root {
+  --radius: 4px;
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: #fff;
+  --secondary: var(--wash);
+  --secondary-foreground: var(--ink);
+  --muted: var(--wash);
+  --muted-foreground: var(--soft);
+  --accent: var(--wash);
+  --accent-foreground: var(--ink);
+  --destructive: var(--red);
+  --destructive-foreground: #fff;
+  --border: var(--rule);
+  --input: var(--edge);
+  --ring: var(--pen);
+  --brand: var(--yellow);
+  --brand-foreground: var(--ink);
+  --brand-soft: color-mix(in oklab, var(--yellow) 28%, white);
+  --panel: var(--wash);
+  --good: var(--green);
+  --good-soft: oklch(0.955 0.045 150);
+  --warn: oklch(0.56 0.13 65);
+  --warn-soft: oklch(0.955 0.06 85);
+  --bad: var(--red);
+  --bad-soft: oklch(0.955 0.03 25);
+  --chart-1: var(--ink);
+  --chart-2: var(--yellow);
+  --chart-3: var(--red);
+  --chart-4: var(--green);
+  --chart-5: var(--edge);
+}
+
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--pen);
+    outline-offset: 2px;
+  }
+}
+
+/* Answers from the assistant (markdown). */
+.answer {
+  line-height: 1.6;
+}
+.answer > * + * {
+  margin-top: 0.75em;
+}
+.answer h1,
+.answer h2,
+.answer h3 {
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 1.4em;
+}
+.answer h1 {
+  font-size: 1.35rem;
+}
+.answer h2 {
+  font-size: 1.2rem;
+}
+.answer h3 {
+  font-size: 1.05rem;
+}
+.answer > :first-child {
+  margin-top: 0;
+}
+.answer ul,
+.answer ol {
+  padding-left: 1.4em;
+}
+.answer ul {
+  list-style: disc;
+}
+.answer ol {
+  list-style: decimal;
+}
+.answer li + li {
+  margin-top: 0.3em;
+}
+.answer strong {
+  font-weight: 700;
+}
+.answer a {
+  text-decoration: underline;
+}
+.answer table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+.answer th,
+.answer td {
+  border: 1px solid var(--color-border);
+  padding: 0.4em 0.7em;
+  text-align: left;
+  white-space: nowrap;
+}
+.answer th {
+  background: var(--color-muted);
+}
+.answer code {
+  background: var(--color-muted);
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+.answer blockquote {
+  border-left: 4px solid var(--color-brand);
+  padding-left: 0.9em;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* The bar stays in sight, and on phones nothing hides behind the tabs at the bottom. */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+#root {
+  padding-bottom: var(--tabs, 0);
+}

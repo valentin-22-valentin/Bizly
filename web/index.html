@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bizly</title>
+  <link rel="icon" href="/brand/icon">
+  <link rel="preload" href="/vendor/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vendor/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="/bar.css">
+  <link rel="stylesheet" href="/brand/brand.css">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="logo" href="/"><img src="/brand/logo" alt=""></a>
+    <div class="mode" id="mode" role="group"><a href="#/" data-mode="b2b"></a><a href="#/people" data-mode="b2c"></a><a href="/firma/" data-mode="firma"></a></div>
+    <nav id="nav">
+      <a href="#/" data-nav="new"></a>
+      <a href="#/searches" data-nav="list"></a>
+    </nav>
+    <p class="quota" id="quota"></p>
+    <p class="who"><b id="who"></b><button id="logout" type="button"></button></p>
+    <button class="lang" id="lang" type="button"><span data-lang="en">EN</span><span data-lang="ro">RO</span></button>
+  </header>
+  <main id="main" data-view="new">
+    <section id="panel" tabindex="-1"></section>
+    <aside id="side">
+      <div id="map"></div>
+      <div id="detail" hidden></div>
+      <div id="map-bar"><p id="map-says"></p><button class="go" id="map-back" type="button"></button></div>
+    </aside>
+    <button id="map-open" type="button"></button>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/vendor/maplibre/maplibre-gl.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

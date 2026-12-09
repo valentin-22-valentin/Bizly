@@ -1,0 +1,12 @@
+{
+  "name": "Bizly",
+  "port": 8420,
+  "database": null,
+  "example": true,
+  "parts": [
+    "b2b",
+    "b2c",
+    "firma"
+  ],
+  "color": "#ffd21f"
+}

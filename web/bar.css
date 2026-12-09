@@ -1,0 +1,66 @@
+/* The top bar and what the whole program has in common. Used by index.html and by the pages in firma/. */
+@font-face { font-family: Archivo; src: url(/vendor/fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0,U+2113; }
+@font-face { font-family: Archivo; src: url(/vendor/fonts/archivo-latin-wdth-normal.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+:root {
+  color-scheme: light;
+  --yellow: #ffd21f;
+  --marker: #ffe878;      /* highlighter */
+  --ink: #15171c;
+  --soft: #565b66;
+  --rule: #d9dbdf;
+  --edge: #878c97;        /* borders of things you can press */
+  --wash: #f4f5f6;
+  --paper: #fff;
+  --pen: #1c3fc4;         /* ballpoint blue */
+  --green: #12703f;
+  --red: #b3261e;
+  font: 400 16px/1.45 Archivo, "Segoe UI", sans-serif;
+}
+
+/* ---- top bar */
+.bar { display: flex; align-items: center; gap: 36px; height: 60px; padding: 0 36px; background: var(--yellow); }
+.mode { display: flex; flex: none; border: 2px solid var(--ink); border-radius: 4px; overflow: hidden; font-size: 15px; }
+.mode a { display: flex; gap: 7px; padding: 5px 12px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.mode a:hover { background: rgb(0 0 0 / .1); }
+.mode a[aria-current] { background: var(--ink); color: var(--yellow); }
+.mode b { font-weight: 720; }
+.bar nav { display: flex; gap: 26px; height: 100%; }
+.bar nav a { display: grid; place-items: center; white-space: nowrap; color: var(--ink); text-decoration: none; font-weight: 520; }
+.bar nav a:hover { box-shadow: inset 0 -2px 0 var(--ink); }
+.bar nav a[aria-current] { box-shadow: inset 0 -5px 0 var(--ink); }
+.quota { margin-left: auto; font-size: 14px; font-variant-numeric: tabular-nums; }
+.lang { display: flex; flex: none; padding: 0; border: 2px solid var(--ink); border-radius: 4px; background: none; font-size: 15px; font-weight: 640; overflow: hidden; }
+.lang span { padding: 5px 11px; }
+.lang span.on { background: var(--ink); color: var(--yellow); }
+.lang:hover span:not(.on) { background: rgb(0 0 0 / .1); }
+body:not([data-page]) .bar { visibility: hidden; }
+.who { display: flex; gap: 14px; align-items: baseline; font-size: 15px; white-space: nowrap; }
+.who b { max-width: 16ch; overflow: hidden; text-overflow: ellipsis; font-weight: 640; }
+.who button { padding: 4px 0; border: 0; background: none; text-decoration: underline; text-underline-offset: 3px; }
+.who button:hover { text-decoration-thickness: 3px; }
+.logo { flex: none; margin-right: -8px; }
+.logo img { display: block; width: auto; height: 38px; }
+.mode [data-mode=firma] span { display: none; }
+
+.bar nav + .who { margin-left: auto; }
+@media (max-width: 1600px) { .quota { display: none; } .who { margin-left: auto; } }
+@media (max-width: 1250px) { .bar { gap: 22px; padding-inline: 26px; } .mode span { display: none; } }
+@media (max-width: 1000px) { .who b { display: none; } }
+
+/* ---- phones: the three parts of the program are within reach of the thumb */
+@media (max-width: 860px), (max-width: 960px) and (max-height: 500px) {
+  :root { --tabs: calc(58px + env(safe-area-inset-bottom)); }
+  .bar { flex-wrap: wrap; gap: 0 14px; height: auto; padding: 9px 16px 0; padding-top: max(9px, env(safe-area-inset-top)); }
+  .logo img { height: 34px; }
+  .bar .who { margin: 0 0 0 auto; }
+  .bar nav { order: 2; flex: 1 0 100%; gap: 22px; height: 42px; overflow-x: auto; scrollbar-width: none; }
+  .bar .mode { position: fixed; z-index: 30; inset: auto 0 0; height: var(--tabs); padding-bottom: env(safe-area-inset-bottom); border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: var(--paper); }
+  .bar .mode a { flex: 1; flex-direction: column; align-items: center; justify-content: center; gap: 0; padding: 0 4px; font-size: 16px; line-height: 1.2; }
+  .bar .mode a + a { border-left: 1px solid var(--rule); }
+  .bar .mode a span { display: block; font-size: 12.5px; }
+  .bar .mode a[aria-current] { background: var(--ink); color: var(--yellow); }
+  .lang span { padding: 5px 10px; }
+}

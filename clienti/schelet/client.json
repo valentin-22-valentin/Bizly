@@ -1,0 +1,12 @@
+{
+  "name": "Bizly",
+  "port": 8430,
+  "database": "Bizly_Schelet",
+  "example": false,
+  "parts": [
+    "b2b",
+    "b2c",
+    "firma"
+  ],
+  "color": "#ffd21f"
+}

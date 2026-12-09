@@ -1,0 +1,6 @@
+aiohttp>=3.9
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+fake-useragent>=1.5    # optional: falls back to a built-in UA pool if missing
+pyodbc>=5.2            # SQL Server
+openpyxl>=3.1          # Excel export
