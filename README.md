@@ -55,15 +55,15 @@ You need Windows, Python 3.11 or newer and SQL Server (Express is enough) with W
 1. Copy `.env.example` to `.env` and fill in the keys:
    - `GOOGLE_API_KEY`: a Google Cloud key with **Places API (New)** switched on.
    - `GEMINI_API_KEY`: for B2C and the assistant. Free, from Google AI Studio.
-2. Run `inditas.bat`. The first time it creates `.venv` and installs `requirements.txt`; the database and its tables are created by the program.
+2. Run `start.bat`. The first time it creates `.venv` and installs `requirements.txt`; the database and its tables are created by the program.
 3. Open <http://localhost:8420> and sign up.
 
 ### Two versions
 
 | | | |
 |---|---|---|
-| `inditas.bat` | **demo**: with the demo company from the database | <http://localhost:8420> |
-| `inditas_schelet.bat` | **empty**: for a new client | <http://localhost:8430> |
+| `start.bat` | **demo**: with the demo company from the database | <http://localhost:8420> |
+| `start_empty.bat` | **empty**: for a new client | <http://localhost:8430> |
 
 The two can run at the same time, each with its own database (the empty one uses `Bizly_Schelet`, created at its first start).
 
@@ -77,7 +77,7 @@ The two can run at the same time, each with its own database (the empty one uses
 | `parts` | which parts it gets: `b2b`, `b2c`, `firma` |
 | `example` | whether it shows the demo company until it has its own data |
 
-For its own logo, put a `logo.svg` (or `.png`) and an `icon.svg` in the folder. Start it with `inditas.bat bakery`.
+For its own logo, put a `logo.svg` (or `.png`) and an `icon.svg` in the folder. Start it with `start.bat bakery`.
 
 ## The database
 
